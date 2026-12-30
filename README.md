@@ -1,8 +1,57 @@
+<div align="center">
+
+<img src="assets/Sorot-Logo.png" width="104" alt="Logo Sorot Studio">
+
 # Sorot Studio
 
-Editor subtitle closed source untuk Windows 10/11 x64. Transkripsikan klip, rapikan timing lewat waveform, dan ekspor subtitle dengan highlight serta animasi per kata.
+**Buat subtitle yang mengikuti suara, kata demi kata.**
 
-## Sebelum mulai
+Transkripsi, koreksi waktu, dan animasi teks dalam satu editor untuk Windows 10 dan 11 x64.
+
+[**Unduh Sorot Studio v1.0.0 · 11,9 MB**](https://github.com/IRFANru/Sorot/releases/download/v1.0.0/Sorot-Studio-v1.0.0.exe) · [Semua rilis](https://github.com/IRFANru/Sorot/releases) ·
+![Pergantian template, posisi teks dan sorotan per kata di Sorot Studio](assets/Sorot-Preview.gif)
+
+</div>
+
+> **Saat pertama dibuka**, Sorot mengunduh sekitar 905 MB komponen dan model Whisper Small. Siapkan internet dan minimal 4 GB ruang kosong. Setelah persiapan selesai, kamu bisa membuat subtitle secara lokal tanpa internet.
+
+## Dari klip ke subtitle
+
+1. **Impor video** dengan `Ctrl+I`. Tekan `Ctrl+M`, pilih Whisper Small, bahasa Indonesia dan mode Akurat. Masukkan nama atau istilah khusus seperti `Lucia, GOTY` lalu simpan.
+2. **Klik Transkripsi** dan pilih baris untuk melihat bagian yang ingin diperiksa. Klik dua kali kolom Teks untuk memperbaiki ejaan. Geser tepi blok pada waveform untuk menyelaraskan waktu dengan suara.
+3. **Pilih Template** dan coba animasi Pop. Nonaktifkan **Terapkan ke semua subtitle** jika hanya satu kalimat yang perlu tampil berbeda.
+4. **Simpan proyek** dengan `Ctrl+S`. Tekan `Ctrl+E` untuk memilih format, kualitas dan resolusi. Hasil satu klip masuk ke subfolder `Sorot` di sebelah video asli.
+
+![Editor dengan daftar subtitle, video vertikal, template dan waveform](assets/Sorot-Editor.png)
+
+## Atur posisi dan gaya
+
+Aktifkan **Edit di preview** untuk menggeser teks. Gunakan **Snap** agar teks menempel ke tengah video atau garis panduan. Tahan Alt untuk bergerak bebas. Tarik garis dari penggaris dan klik kanan untuk menghapusnya. Garis bantu tidak ikut diekspor.
+
+![Pengaturan font, warna dan posisi dengan panduan sepertiga layar](assets/Sorot-Gaya.png)
+
+- **Gaya berulang** — Simpan preset di panel Template. Gunakan **File → Preset** untuk memindahkan file `.sorotpreset` ke PC lain.
+- **Tata letak** — Seret judul panel ke tepi untuk membagi ruang atau ke tengah untuk menggabungkan tab. Gunakan **Layout** untuk membuka panel yang tertutup dan menyimpan susunan.
+- **Pratinjau** — Pilih Fit untuk melihat seluruh video. Tahan Shift sambil menyeret untuk menggeser tampilan yang diperbesar. Full, Half dan Quarter hanya memengaruhi kualitas pratinjau.
+
+## Pilih hasil ekspor
+
+| Tujuan | Pengaturan |
+| --- | --- |
+| Video siap unggah | Aktifkan Hardsub dan pilih MP4 H.264 atau H.265 |
+| Lapisan teks untuk editor video | Pilih MOV transparan ProRes 4444 tanpa audio. Letakkan di track atas dan sejajarkan awal klip. Ukuran file bisa besar. |
+| Subtitle terpisah | Matikan Render video dan pilih SRT |
+| Subtitle dengan gaya | Pilih ASS. Tampilan bergantung pada pemutar dan font yang terpasang. |
+| Banyak klip sekaligus | Tekan `Ctrl+B`, tambahkan klip, pilih preset, bahasa, folder dan format lalu mulai antrean |
+
+## Panduan teknis
+
+Unduh EXE dan SHA256SUMS.txt dari [halaman rilis](https://github.com/IRFANru/Sorot/releases/latest). Setelah verifikasi, buka EXE, tinjau lisensi dan pilih **Unduh dan buka**.
+
+<details>
+<summary><b>Persiapan pertama dan verifikasi unduhan</b></summary>
+
+
 
 Unduh hanya dari [IRFANru/Sorot](https://github.com/IRFANru/Sorot/releases). Satu EXE tanpa installer. File ini belum ditandatangani secara digital. Cek hash di PowerShell dari folder unduhan dan bandingkan hasilnya dengan SHA256SUMS.txt.
 
@@ -14,38 +63,21 @@ Unduh hanya dari [IRFANru/Sorot](https://github.com/IRFANru/Sorot/releases). Sat
 - Jika jaringan terputus, buka kembali EXE untuk mencoba lagi. Paket yang sudah selesai diverifikasi tetap tersedia. Jangan hapus folder data yang menyimpan proyek dan preset.
 - Sorot tidak mengunggah klip ke GitHub. Pilih model lokal untuk menjaga pemrosesan audio di PC.
 
-## Mulai dalam lima langkah
 
-1. Buka [GitHub Releases](https://github.com/IRFANru/Sorot/releases/latest). Unduh Sorot-Studio-v1.0.0.exe dan SHA256SUMS.txt. Cocokkan SHA-256 menggunakan perintah di bawah, lalu buka EXE. Pada penggunaan pertama, tinjau lisensi dan pilih **Unduh dan buka**. Tunggu hingga editor terbuka.
-2. Klik **Impor** untuk memilih klip. Buka **Ctrl+M**, pilih Small untuk pemrosesan lokal, bahasa Indonesia dan mode Akurat. Tambahkan nama tokoh atau istilah penting, pisahkan dengan koma. Simpan pengaturan.
-3. Klik **Transkripsi**. Klik satu baris untuk melihat cuplikannya. Klik dua kali pada kolom Teks untuk mengoreksi kata. Tarik tepi blok waveform untuk mengubah waktu mulai atau akhir.
-4. Buka **Template**. Matikan **Terapkan ke semua subtitle** untuk mengatur satu baris. Di **Gaya dan posisi**, pilih font, warna dan animasi. Aktifkan Edit di preview untuk menyeret teks.
-5. Simpan proyek dengan **Ctrl+S** sebelum ekspor. Klik **Ekspor** dan pilih format. Hasil ekspor satu klip ada di subfolder Sorot di sebelah video asli.
+</details>
 
-## Memilih hasil
-
-| Kebutuhan | Pilihan |
-| --- | --- |
-| Video dengan teks permanen | MP4 H.264 atau H.265, aktifkan Hardsub |
-| Teks animasi di atas video lain | MOV transparan ProRes 4444 tanpa audio. Letakkan di track atas, sejajarkan awal klip. File bisa besar. |
-| Subtitle biasa | Matikan Render video dan centang SRT |
-| Teks dengan gaya | Centang ASS. Hasil tergantung dukungan pemutar dan font yang terpasang. |
-| Banyak video | Batch render, tambahkan klip, pilih preset, bahasa, folder hasil dan format, lalu mulai antrean |
-
-## Workspace dan preview
-
-- Seret judul panel ke tepi panel lain untuk membagi area, atau ke tengah untuk menggabungkan tab. Klik ganda untuk melepas panel. Buka Layout untuk menampilkan panel yang tertutup atau menyimpan susunan.
-- Fit menyesuaikan ukuran video. Gunakan Shift sambil menyeret untuk menggeser gambar saat diperbesar. Full, Half dan Quarter hanya mengubah tampilan preview.
-- Pilih Safe margin, Rule of thirds, grid atau garis tengah. Aktifkan Ruler dan tarik garis dari penggaris atas atau kiri. Klik kanan garis untuk menghapus.
-- Snap menempelkan teks ke tengah video dan panduan aktif. Tahan Alt saat menyeret untuk bergerak bebas. Garis bantu tidak ikut diekspor.
-
-## Simpan dan pindah PC
+<details>
+<summary><b>Simpan dan pindah PC</b></summary>
 
 **File → Simpan sebagai** menyimpan proyek .sorot. Simpan video aslinya juga karena proyek hanya mencatat lokasinya. Gunakan **File → Proyek terakhir** atau riwayat autosave untuk melanjutkan. Jika video dipindah, tunjukkan lokasi baru ketika diminta.
 
 Simpan gaya dari panel Template. Untuk memindahkannya, gunakan **File → Preset** untuk menyimpan dan memuat .sorotpreset. Sebelum ganti versi, tutup aplikasi dan salin folder data lokal beserta proyek dan video ke cadangan pribadi.
 
-## Model dan privasi
+
+</details>
+
+<details>
+<summary><b>Model dan privasi</b></summary>
 
 Whisper Small diunduh saat persiapan pertama. Medium dan Large v3 Turbo dapat diunduh dari pengaturan. Hybrid memakai Small dan Large v3 Turbo sehingga membutuhkan waktu lebih lama. Periksa kembali nama dan istilah sebelum publikasi.
 
@@ -53,13 +85,21 @@ Mode lokal memproses audio di komputer. OpenAI, Gemini dan Groq memerlukan inter
 
 Aplikasi menyimpan pengaturan, riwayat proyek, lokasi media dan preset di `%LOCALAPPDATA%\Sorot Studio`. Penyimpanan API key opsional menggunakan Windows Credential Manager. Jangan bagikan folder data, kredensial atau file proyek pribadi. Unduhan model menghubungi Hugging Face. Pengecekan versi menghubungi GitHub secara manual.
 
-## Pembaruan
+
+</details>
+
+<details>
+<summary><b>Pembaruan</b></summary>
 
 Buka **Help → Cek pembaruan**. Sumber pembaruan dikunci ke [IRFANru/Sorot](https://github.com/IRFANru/Sorot). Klik **Cek versi terbaru**. Baca catatan rilis lalu unduh ke folder baru. Aplikasi mencocokkan SHA-256 dari GitHub. Tutup versi lama, lalu jalankan EXE baru secara manual. Jangan gunakan repo yang tidak dikenal.
 
 Jika belum ada rilis stabil atau checksum belum tersedia, periksa halaman Releases dan identitas penerbit. Cek **Help → Riwayat versi** atau CHANGELOG.md untuk informasi versi.
 
-## Pintasan
+
+</details>
+
+<details>
+<summary><b>Pintasan</b></summary>
 
 | Tombol | Fungsi |
 | --- | --- |
@@ -71,6 +111,9 @@ Jika belum ada rilis stabil atau checksum belum tersedia, periksa halaman Releas
 | Ctrl+B | Batch render |
 | Ctrl+E | Ekspor |
 | F1 | Panduan |
+
+
+</details>
 
 ## Komponen
 
