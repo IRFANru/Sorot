@@ -2,7 +2,7 @@
 
 ## Isi EXE
 
-Sorot Studio v1.0.0 memuat peluncur Windows, modul Sorot terkompilasi, ikon, daftar URL dan SHA-256, serta [Python 3.13.17 embeddable x64](https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip) tanpa modifikasi. Copyright © Python Software Foundation dan kontributor. Salinan lengkap [lisensi dan pemberitahuan bawaan Python](PYTHON-LICENSE.txt) juga terdapat di runtime Python. [Sumber Python](https://github.com/python/cpython/tree/v3.13.17).
+Sorot Studio v1.0.1 memuat peluncur Windows, modul Sorot terkompilasi, ikon, daftar URL dan SHA-256, serta [Python 3.13.17 embeddable x64](https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip) tanpa modifikasi. Copyright © Python Software Foundation dan kontributor. Salinan lengkap [lisensi dan pemberitahuan bawaan Python](PYTHON-LICENSE.txt) juga terdapat di runtime Python. [Sumber Python](https://github.com/python/cpython/tree/v3.13.17).
 
 ## Komponen yang diambil langsung oleh pengguna
 

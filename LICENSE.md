@@ -1,4 +1,4 @@
-# Ketentuan penggunaan Sorot Studio v1.0.0
+# Ketentuan penggunaan Sorot Studio v1.0.1
 
 Hak cipta 2026 pemegang hak Sorot Studio. Hak atas kode Sorot tetap pada pemegang hak masing-masing.
 

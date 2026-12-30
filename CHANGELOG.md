@@ -1,8 +1,12 @@
 # Riwayat perubahan Sorot Studio
 
-## Belum dirilis
+## Sorot Studio v1.0.1
 
-Belum ada perubahan baru.
+- Logo baru di EXE, persiapan awal, editor, Tentang dan pembaruan.
+- Pilihan folder model tambahan dan folder awal untuk EXE pembaruan.
+- Penghapusan model tambahan dengan konfirmasi dan perlindungan model aktif.
+- Simpan, muat dan reset preferensi lewat File → Pengaturan.
+- Cadangan otomatis untuk data lama saat pertama ditemukan.
 
 ## v1.0.0 — 30 Desember 2026
 
