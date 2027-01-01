@@ -8,7 +8,7 @@
 
 Transkripsi, koreksi waktu, dan animasi teks dalam satu editor untuk Windows 10 dan 11 x64.
 
-[**Unduh Sorot Studio v1.0.1 · 12,2 MB**](https://github.com/IRFANru/Sorot/releases/download/v1.0.1/Sorot-Studio-v1.0.1.exe) · [Semua rilis](https://github.com/IRFANru/Sorot/releases)
+[**Unduh Sorot Studio v1.1.0**](https://github.com/IRFANru/Sorot/releases/download/v1.1.0/Sorot-Studio-v1.1.0.exe) · [Semua rilis](https://github.com/IRFANru/Sorot/releases)
 
 ![Pergantian template, posisi teks dan sorotan per kata di Sorot Studio](assets/Sorot-Preview.gif)
 
@@ -16,16 +16,22 @@ Transkripsi, koreksi waktu, dan animasi teks dalam satu editor untuk Windows 10 
 
 > **Saat pertama dibuka**, Sorot mengunduh sekitar 905 MB komponen dan model Whisper Small. Siapkan internet dan minimal 4 GB ruang kosong. Setelah persiapan selesai, kamu bisa membuat subtitle secara lokal tanpa internet.
 
-## Baru di v1.0.1
+## Baru di v1.1.0
 
-Logo Sorot kini sama di EXE dan editor. Buka **File → Pengaturan** untuk memilih lokasi unduhan, mengelola model dan menyimpan preferensi. [Lihat riwayat perubahan](CHANGELOG.md)
+- Ganti template tanpa menggeser posisi tiap subtitle. Ukuran teks, kapitalisasi dan pembagian baris tetap mengikuti pengaturanmu.
+- Tentukan nama dan folder hasil ekspor. Pantau progres render, lalu klik **Tampilkan di Explorer** untuk memilih file hasilnya. Sorot menambahkan nomor jika nama sudah dipakai.
+- Gunakan Ctrl+Z untuk membatalkan edit dan Ctrl+Y untuk mengulanginya. Geser waveform secara horizontal dan atur pintasan di menu Pengaturan.
+- Mulai dari proyek kosong atau lanjutkan lewat **File → Proyek terbaru**. Pilih preset saat membuat subtitle, lihat estimasi waktu transkripsi atau batalkan proses.
+- Sorot memakai kembali gambar waveform dan tata letak teks saat pemutaran.
 
-**Sudah memakai v1.0.0?** Simpan proyek, lalu buka **Help → Cek pembaruan → Cek versi terbaru**. Unduh ke folder pilihan, tutup versi lama dan jalankan EXE baru. Perbarui pintasan lama jika perlu. Pada akun Windows yang sama, Sorot memakai kembali komponen yang sudah disiapkan. Folder `Models` yang kamu taruh sendiri di samping EXE perlu ikut dipindah jika kamu pindah folder.
+[Riwayat perubahan](CHANGELOG.md)
+
+**Sudah memakai versi sebelumnya?** Simpan proyek, lalu buka **Help → Cek pembaruan → Cek versi terbaru**. Unduh ke folder pilihan, tutup versi lama dan jalankan EXE baru. Perbarui pintasan lama jika perlu. Pada akun Windows yang sama, Sorot memakai kembali komponen yang sudah disiapkan. Folder `Models` yang kamu taruh sendiri di samping EXE perlu ikut dipindah jika kamu pindah folder.
 
 <details>
 <summary><b>Lokasi file dan pengelolaan model</b></summary>
 
-EXE bisa disimpan di folder pilihan. Buka **File → Pengaturan → Penyimpanan dan unduhan** untuk melihat lokasi komponen dan membuka folder data.
+EXE bisa disimpan di folder pilihan. Buka **Pengaturan → Penyimpanan dan unduhan** untuk melihat lokasi komponen dan membuka folder data.
 
 | File | Lokasi |
 | --- | --- |
@@ -43,18 +49,18 @@ Perubahan lokasi tidak memindahkan unduhan lama. Unduh model tambahan lewat `Ctr
 <summary><b>Preferensi, cadangan dan reset</b></summary>
 
 - **Simpan preferensi** menghasilkan file `.sorotsettings` berisi pilihan model, bahasa, mode, istilah khusus, Snap dan opsi membuka proyek terakhir. Periksa istilah khusus sebelum membagikannya. Kunci API, jalur folder, pilihan model API spesifik dan preset gaya tidak ikut. Model eksternal diwakili Small.
-- **Muat preferensi** memerlukan model lokal terkait sudah tersedia. Untuk preset gaya gunakan **File → Preset**.
-- **Reset preferensi** mengembalikan Small, Indonesia, Akurat, istilah kosong, Snap aktif dan buka proyek terakhir aktif. Folder, proyek, preset, tata letak dan kredensial tetap disimpan.
-- Saat pertama menemukan data lama, v1.0.1 menyalin pengaturan, preset, tata letak, penunjuk proyek terakhir dan file autosave yang tersedia ke `%LOCALAPPDATA%\Sorot Studio\Backup-v1.0.1`. Simpan salinan video dan proyek manual secara terpisah. Jangan unggah folder cadangan ke GitHub.
+- **Muat preferensi** memerlukan model lokal terkait sudah tersedia. Untuk preset gaya gunakan **Preset**.
+- **Reset preferensi** mengembalikan Small, Indonesia, Akurat, istilah kosong, Snap aktif dan mulai dari proyek kosong. Folder, proyek, preset, tata letak dan kredensial tetap disimpan.
+- Saat pertama menemukan data lama, v1.0.1 menyalin pengaturan, preset, tata letak, penunjuk proyek terakhir dan file autosave yang tersedia ke `%LOCALAPPDATA%\Sorot Studio\Backup-v1.1.0`. Simpan salinan video dan proyek manual secara terpisah. Jangan unggah folder cadangan ke GitHub.
 
 </details>
 
 ## Dari klip ke subtitle
 
 1. **Impor video** dengan `Ctrl+I`. Tekan `Ctrl+M`, pilih Whisper Small, bahasa Indonesia dan mode Akurat. Masukkan nama atau istilah khusus seperti `Lucia, GOTY` lalu simpan.
-2. **Klik Transkripsi** dan pilih baris untuk melihat bagian yang ingin diperiksa. Klik dua kali kolom Teks untuk memperbaiki ejaan. Geser tepi blok pada waveform untuk menyelaraskan waktu dengan suara.
+2. **Klik Buat subtitle**, pilih preset dan mulai transkripsi. Setelah selesai, buka editor dan pilih baris untuk melihat bagian yang ingin diperiksa. Klik dua kali kolom Teks untuk memperbaiki ejaan. Geser tepi blok pada waveform untuk menyelaraskan waktu dengan suara.
 3. **Pilih Template** dan coba animasi Pop. Nonaktifkan **Terapkan ke semua subtitle** jika hanya satu kalimat yang perlu tampil berbeda.
-4. **Simpan proyek** dengan `Ctrl+S`. Tekan `Ctrl+E` untuk memilih format, kualitas dan resolusi. Hasil satu klip masuk ke subfolder `Sorot` di sebelah video asli.
+4. **Simpan proyek** dengan `Ctrl+S`. Tekan `Ctrl+E` untuk memilih format, kualitas dan resolusi. Tentukan nama dan folder hasil. Secara bawaan hasil satu klip masuk ke subfolder `Sorot` di sebelah video asli.
 
 ![Editor dengan daftar subtitle, video vertikal, template dan waveform](assets/Sorot-Editor.png)
 
@@ -64,7 +70,7 @@ Aktifkan **Edit di preview** untuk menggeser teks. Gunakan **Snap** agar teks me
 
 ![Pengaturan font, warna dan posisi dengan panduan sepertiga layar](assets/Sorot-Gaya.png)
 
-- **Gaya berulang** — Simpan preset di panel Template. Gunakan **File → Preset** untuk memindahkan file `.sorotpreset` ke PC lain.
+- **Gaya berulang** — Simpan preset di panel Template. Gunakan **Preset** untuk memindahkan file `.sorotpreset` ke PC lain.
 - **Tata letak** — Seret judul panel ke tepi untuk membagi ruang atau ke tengah untuk menggabungkan tab. Gunakan **Layout** untuk membuka panel yang tertutup dan menyimpan susunan.
 - **Pratinjau** — Pilih Fit untuk melihat seluruh video. Tahan Shift sambil menyeret untuk menggeser tampilan yang diperbesar. Full, Half dan Quarter hanya memengaruhi kualitas pratinjau.
 
@@ -89,7 +95,7 @@ Unduh EXE dan SHA256SUMS.txt dari [halaman rilis](https://github.com/IRFANru/Sor
 
 Unduh hanya dari [IRFANru/Sorot](https://github.com/IRFANru/Sorot/releases). Satu EXE tanpa installer. File ini belum ditandatangani secara digital. Cek hash di PowerShell dari folder unduhan dan bandingkan hasilnya dengan SHA256SUMS.txt.
 
-    Get-FileHash .\Sorot-Studio-v1.0.1.exe -Algorithm SHA256
+    Get-FileHash .\Sorot-Studio-v1.1.0.exe -Algorithm SHA256
 
 - Windows x64 dengan .NET Framework 4.8 dan Microsoft Visual C++ Runtime x64. Jika DLL runtime tidak ditemukan, pasang [runtime dari Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - Siapkan internet untuk unduhan awal sekitar 905 MB dan sedikitnya 4 GB ruang kosong. Komponen disimpan per akun di %LOCALAPPDATA%\Sorot Studio\Runtime-1. Memindahkan EXE ke PC baru akan memerlukan persiapan ulang.
@@ -103,9 +109,9 @@ Unduh hanya dari [IRFANru/Sorot](https://github.com/IRFANru/Sorot/releases). Sat
 <details>
 <summary><b>Simpan dan pindah PC</b></summary>
 
-**File → Simpan sebagai** menyimpan proyek .sorot. Simpan video aslinya juga karena proyek hanya mencatat lokasinya. Gunakan **File → Proyek terakhir** atau riwayat autosave untuk melanjutkan. Jika video dipindah, tunjukkan lokasi baru ketika diminta.
+**File → Simpan sebagai** menyimpan proyek .sorot. Simpan video aslinya juga karena proyek hanya mencatat lokasinya. Gunakan **File → Proyek terbaru** atau riwayat autosave untuk melanjutkan. Jika video dipindah, tunjukkan lokasi baru ketika diminta.
 
-Simpan gaya dari panel Template. Untuk memindahkannya, gunakan **File → Preset** untuk menyimpan dan memuat .sorotpreset. Sebelum ganti versi, tutup aplikasi dan salin folder data lokal beserta proyek dan video ke cadangan pribadi.
+Simpan gaya dari panel Template. Untuk memindahkannya, gunakan **Preset** untuk menyimpan dan memuat .sorotpreset. Sebelum ganti versi, tutup aplikasi dan salin folder data lokal beserta proyek dan video ke cadangan pribadi.
 
 
 </details>

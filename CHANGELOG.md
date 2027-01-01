@@ -1,5 +1,13 @@
 # Riwayat perubahan Sorot Studio
 
+## Sorot Studio v1.1.0
+
+- Ganti template tanpa menggeser posisi tiap subtitle. Ukuran teks, kapitalisasi dan pembagian baris tetap mengikuti pengaturanmu.
+- Tentukan nama dan folder hasil ekspor. Pantau progres render, lalu klik **Tampilkan di Explorer** untuk memilih file hasilnya. Sorot menambahkan nomor jika nama sudah dipakai.
+- Gunakan Ctrl+Z untuk membatalkan edit dan Ctrl+Y untuk mengulanginya. Geser waveform secara horizontal dan atur pintasan di menu Pengaturan.
+- Mulai dari proyek kosong atau lanjutkan lewat **File → Proyek terbaru**. Pilih preset saat membuat subtitle, lihat estimasi waktu transkripsi atau batalkan proses.
+- Sorot memakai kembali gambar waveform dan tata letak teks saat pemutaran.
+
 ## Sorot Studio v1.0.1
 
 - Logo baru di EXE, persiapan awal, editor, Tentang dan pembaruan.
