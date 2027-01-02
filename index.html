@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sorot Studio | Subtitle otomatis untuk Windows</title>
+<link rel="icon" href="Sorot-Logo.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:24px}body{margin:0;background:#101014;color:#fafafa;font:16px/1.55 "Segoe UI",sans-serif;--a:#32dfd5}main,header,footer{width:min(1140px,90%);margin:auto}header,nav,footer,.brand,.actions{display:flex;align-items:center;gap:24px}header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid #303038}.brand{gap:10px;font-size:20px;font-weight:700;letter-spacing:-.6px}.brand img{width:38px;border-radius:10px}a{color:inherit;text-decoration:none}nav,footer,p{color:#bcbcc9}a:hover,a:focus-visible,b,em,small{color:var(--a)}.hero{display:grid;grid-template-columns: .86fr 1.14fr;gap:4%;align-items:center;padding:9% 0}small{font-weight:700;letter-spacing:2px;font-size:12px}h1,h2{letter-spacing:-.05em;line-height:1.06;margin:18px 0}h1{font-size:clamp(44px,5.35vw,76px)}em{font-style:normal}h2{font-size:clamp(32px,4vw,50px)}p{max-width:50ch;font-size:18px}.cta{display:inline-block;padding:13px 20px;border-radius:10px;background:var(--a);color:#071716;font-weight:700}.cta:hover,.cta:focus-visible{background:white;color:#111}.actions{margin-top:28px;flex-wrap:wrap;gap:16px}.preview{background:radial-gradient(ellipse,#175650,transparent 68%);position:relative}.preview img{display:block;width:100%;border:1px solid #45454f;border-radius:12px;box-shadow:0 20px 80px #0dcbb521}.tabs{display:flex;justify-content:center;gap:8px;margin-top:18px}button,.soon{background:#222229;border:1px solid #393941;border-radius:8px;padding:10px 15px;font:inherit;font-size:14px;color:#ddd}button{cursor:pointer}button[aria-pressed=true]{color:var(--a);border-color:#26726e;background:#13302f}.features{border-block:1px solid #33333c;display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:44px 0}.features p{font-size:16px;margin:8px 0}h3{font-size:21px;margin:12px 0 0;letter-spacing:-.5px}#shortclip{margin:7% 0;padding:5%;background:linear-gradient(112deg,#202129,#142e31);border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:24px}.soon{display:inline-block;color:#cfdbdc}footer{font-size:14px;padding-bottom:35px}
+@media(max-width:850px){.hero,.features{grid-template-columns:1fr;gap:32px}.hero{padding:54px 0}.preview{max-width:640px}#shortclip{flex-direction:column;align-items:start;padding:26px}nav{gap:14px;font-size:14px}nav a:first-child{display:none}.brand{font-size:17px}.brand img{width:30px}footer{flex-wrap:wrap}p{font-size:16px}}
+@media(max-width:440px){nav a:last-child{display:none}}
+</style>
+<header><a class="brand" href="#"><img src="Sorot-Logo.png" alt="">Sorot Studio</a><nav><a href="#fitur">Fitur</a><a href="#shortclip">ShortClip</a><a href="https://github.com/IRFANru/Sorot">GitHub ↗</a></nav></header>
+<main><section class="hero"><div><small>WINDOWS 10 / 11 · 64-BIT</small>
+<h1>Subtitle yang<br>mengikuti<br><em>tiap kata.</em></h1>
+<p>Ubah suara jadi teks otomatis. Geser timing di waveform, pilih gaya, lalu lihat hasilnya langsung di video.</p>
+<div class="actions"><a class="cta" href="https://github.com/IRFANru/Sorot/releases/latest">Unduh Sorot di GitHub ↗</a><a href="#fitur">Lihat fitur ↓</a></div></div>
+<div class="preview"><a id="full" href="Sorot-Editor.png"><img id="screen" src="Sorot-Editor.png" alt="Editor subtitle Sorot Studio"></a>
+<div class="tabs"><button aria-pressed="true" data-img="Editor">Editor</button><button aria-pressed="false" data-img="Gaya">Gaya teks</button><button aria-pressed="false" data-img="Preview">Demo</button></div></div></section>
+<section class="features" id="fitur">
+<div><small>01 / TRANSKRIPSI</small><h3>Mulai dari rekaman</h3><p>Pilih transkripsi lokal atau online. Koreksi teks sambil memutar bagian yang ingin kamu cek.</p></div>
+<div><small>02 / GAYA</small><h3>Tonjolkan kata aktif</h3><p>Atur font, warna, posisi, dan animasi per kata. Simpan gaya favorit untuk video berikutnya.</p></div>
+<div><small>03 / EKSPOR</small><h3>Proses banyak klip sekaligus</h3><p>Ekspor video dengan subtitle, MOV transparan, atau file SRT dan ASS untuk editor lain.</p></div></section>
+<section id="shortclip"><div><small>SOROT + SHORTCLIP</small><h2>Mau bikin klip juga?</h2><p>Pilih momen dari rekaman panjang, susun facecam dan gameplay, lalu buat subtitle dengan mesin Sorot di ShortClip.</p></div><span class="soon" id="download">Unduhan ShortClip segera hadir</span></section></main>
+<footer>Sorot Studio untuk Windows<a href="https://github.com/IRFANru/Sorot/releases">Semua rilis di GitHub ↗</a></footer>
+<script>
+const buttons=document.querySelectorAll('button'),pic=document.querySelector('#screen');
+buttons.forEach(btn=>btn.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ const name=btn.dataset.img;
+ pic.src=document.querySelector('#full').href='Sorot-'+name+(name==='Preview'?'.gif':'.png');
+ pic.alt=btn.textContent+' Sorot Studio';
+});
+const SHORTCLIP_URL="";
+if(SHORTCLIP_URL){const a=document.createElement('a');a.className='cta';a.href=SHORTCLIP_URL;a.textContent='Unduh ShortClip di GitHub ↗';document.querySelector('#download').replaceWith(a)}
+</script></html>
